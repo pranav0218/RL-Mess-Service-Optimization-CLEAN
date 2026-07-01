@@ -20,9 +20,7 @@ import traceback
 import pickle
 from pathlib import Path
 import pandas as pd
-import torch
 import numpy as np
-from .ml.dqn_model import DQNProviderAgent
 
 logger = logging.getLogger(__name__)
 
@@ -253,6 +251,9 @@ def recommend_dish(request, provider_id):
 
                 if has_dqn:
                     try:
+                        import torch
+                        from .ml.dqn_model import DQNProviderAgent
+
                         with open(dqn_path, 'rb') as f:
                             meta = pickle.load(f)
                         
