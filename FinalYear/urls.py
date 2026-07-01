@@ -26,6 +26,7 @@ from accounts.views import select_role
 
 urlpatterns = [
     path('', select_role, name="select_role"),
+    path('home/', select_role, name="home"),
     path('admin/', admin.site.urls),
     path("chaining/", include("smart_selects.urls")),
     path('select2/', include('django_select2.urls')),

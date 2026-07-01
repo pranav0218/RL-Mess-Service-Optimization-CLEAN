@@ -13,7 +13,7 @@ urlpatterns = [
     path('provider/menu/', views.menu_list, name='menu_list'),
     path('provider/menu/create/', views.menu_create, name='menu_create'),
     path('provider/menu/<int:pk>/update/', views.menu_update, name='menu_update'),
-    path('proivder/menu/<int:pk>/delete/', views.menu_delete, name='menu_delete'),
+    path('provider/menu/<int:pk>/delete/', views.menu_delete, name='menu_delete'),
 
     path('manage-students/', views.manage_students, name='manage_students'),
     path('subscription/<int:subscription_id>/increase-coupons/', views.increase_student_coupons, name='increase_coupons'),
@@ -26,7 +26,7 @@ urlpatterns = [
     # path('mess/stop/<str:meal_type>/', views.stop_mess, name='stop_mess'),
     # path('mark-absents/<str:meal_type>/', views.mark_absent_students, name='mark_absents'),
     path('qr-code/', views.provider_qr_page, name='provider_qr_page'),
-    path('mess/start/<str:meal_type>', views.start_mess, name='start_mess'),
+    path('mess/start/<str:meal_type>/', views.start_mess, name='start_mess'),
     path('mess/stop/<str:meal_type>/', views.stop_mess, name='stop_mess'),
     path('students/<int:student_id>/', views.provider_student_detail_view, name='provider_student_detail'),
 
